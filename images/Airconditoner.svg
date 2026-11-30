@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 595.28 841.89">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: none;
+      }
+
+      .st1, .st2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .st1, .st2, .st3, .st4 {
+        stroke: #231f20;
+      }
+
+      .st2, .st4 {
+        fill: #bcbec0;
+      }
+
+      .st3 {
+        fill: url(#New_Pattern);
+      }
+
+      .st3, .st4 {
+        stroke-miterlimit: 10;
+      }
+    </style>
+    <pattern id="New_Pattern" data-name="New Pattern" x="0" y="0" width="15.7" height="18" patternTransform="translate(-13.09 15)" patternUnits="userSpaceOnUse" viewBox="0 0 15.7 18">
+      <g>
+        <rect class="st0" width="15.7" height="18"/>
+        <line class="st1" x1=".5" y1=".5" x2=".5" y2="17.18"/>
+        <line class="st1" x1="3.5" y1=".5" x2="3.5" y2="17.18"/>
+        <line class="st1" x1="6.5" y1=".5" x2="6.5" y2="17.18"/>
+        <line class="st1" x1="9.2" y1=".82" x2="9.2" y2="17.5"/>
+        <line class="st1" x1="11.9" y1=".5" x2="11.9" y2="17.18"/>
+        <line class="st1" x1="15.2" y1=".82" x2="15.2" y2="17.5"/>
+      </g>
+    </pattern>
+  </defs>
+  <polygon class="st2" points="206.18 316.06 384.62 316.06 390.11 316.06 394.43 440.54 209.73 440.54 206.18 316.06"/>
+  <polygon class="st4" points="187.63 339.68 206.18 316.06 209.73 440.54 192.2 456.8 187.63 339.68"/>
+  <polygon class="st4" points="384.27 458.84 192.2 456.8 209.73 440.54 394.43 440.54 384.27 458.84"/>
+  <circle class="st3" cx="271.98" cy="378.3" r="48.53"/>
+  <polygon class="st4" points="391.64 449.69 407.65 433.43 407.65 402.94 392.77 392.53 393.3 440.49 391.64 440.54 391.64 449.69"/>
+</svg>

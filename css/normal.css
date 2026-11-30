@@ -31,14 +31,11 @@ html {
 
 img {
   max-width: 100%;
-
-  opacity: 0.5;
 }
 
 body {
   font-family: "Comic Relief", system-ui;
-  background-color: brown;
-  background: url(../images/Pakistani_diaspora.jpg) no-repeat;
+  background-color: beige;
 
   background-size: cover;
 }

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 595.28 841.89">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: #5e230d;
+      }
+
+      .st2 {
+        fill: url(#New_Pattern_2);
+        stroke-width: 5px;
+      }
+
+      .st2, .st3 {
+        stroke: #231f20;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .st3 {
+        fill: #fff;
+        stroke-width: .25px;
+      }
+    </style>
+    <pattern id="New_Pattern_2" data-name="New Pattern 2" x="0" y="0" width="21.49" height="21.49" patternTransform="translate(-15.56 15.56)" patternUnits="userSpaceOnUse" viewBox="0 0 21.49 21.49">
+      <g>
+        <rect class="st0" width="21.49" height="21.49"/>
+        <rect class="st3" x=".12" y=".12" width="21.24" height="21.24"/>
+      </g>
+    </pattern>
+  </defs>
+  <path class="st1" d="M212.88,552.13v-74.66c0-152.38,82-177.47,82-177.47,0,0,87.51,23.94,87.51,176.32v74.66S212.88,552.13,212.88,552.13Z"/>
+  <path class="st2" d="M228.08,540.12v-61.27c0-125.05,67.3-145.65,67.3-145.65,0,0,71.81,19.65,71.81,144.71v61.27S228.08,540.12,228.08,540.12Z"/>
+</svg>
