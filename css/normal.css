@@ -61,7 +61,6 @@ main {
   margin: 0 auto;
 }
 main section {
-  display: none;
   gap: 1rem;
   padding: 1.5rem;
 }
