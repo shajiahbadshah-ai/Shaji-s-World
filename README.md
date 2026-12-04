@@ -5,3 +5,4 @@ Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspirere
 Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma: mijn eerder idee was om een weg te maken en daar alle informatie te stoppen van mijn en mijn tweede idee was om een bibliotheek na te maken en dat als je op een boek klikt die dan open gaat en informatie geeft.
 
 
+
