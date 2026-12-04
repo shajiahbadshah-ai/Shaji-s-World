@@ -29,24 +29,20 @@ html {
   margin: 0;
 }
 
-img {
-  max-width: 100%;
-}
-
 body {
   font-family: "Comic Relief", system-ui;
   background-color: beige;
+}
 
-  background-size: cover;
+img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /**************************
 * MARK: Header
 **************************/
-
-header {
-  width: auto;
-}
 
 /**************************
 * MARK: Footer
@@ -61,34 +57,73 @@ footer {
 **************************/
 
 main {
-  width: auto;
-
-  p {
-    color: bisque;
-  }
+  max-width: 1000px;
+  margin: 0 auto;
 }
+main section {
+  display: none;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.muur {
+  background-color: darksalmon;
+  background-image: url("../images/Brickbackground.svg");
+  background-size: cover;
+  background-position: center;
+
+  grid-template-columns: repeat(6, 1fr);
+  align-items: end;
+}
+
+.muur button:nth-child(-n + 3) {
+  grid-column: span 2;
+}
+.muur button:nth-child(4) {
+  grid-column: span 4;
+}
+
+.muur button:nth-child(5) {
+  grid-column: span 2;
+}
+
+.balkons {
+  background-color: beige;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: end;
+}
+
+.straat {
+  background-color: cadetblue;
+  grid-template-columns: 1fr 2fr;
+  align-items: end;
+}
+
 h1 {
-  color: whitesmoke;
+  color: black;
   font-size: 5em;
 }
-main {
-  font: size 2em;
-}
-h2 {
-  color: bisque;
-}
+
 button {
-  background-color: aquamarine;
+  background: none;
   border: none;
-  color: white;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  margin: 4px 2px;
+  padding: 0;
   cursor: pointer;
+  transition: transform 0.3s ease;
 }
+
+button:hover,
+button:focus-visible {
+  transform: scale(1.05);
+}
+button:active {
+  transform: scale(0.95);
+}
+
+header {
+  width: auto;
+}
+
 .interesses {
   display: flex;
 
@@ -125,5 +160,5 @@ button {
 }
 
 .webring a {
-  font-size: 8em;
+  font-size: 2em;
 }
