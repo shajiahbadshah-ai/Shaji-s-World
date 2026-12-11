@@ -3,8 +3,8 @@
 **************************/
 
 @font-face {
-  font-family: "Comic Relief";
-  src: url(../fonts/ComicRelief-Regular.woff2);
+  font-family: "Marhey";
+  src: url(../fonts/Marhey\ \(1\)/);
   font-weight: 400;
   font-style: normal;
 }
@@ -14,14 +14,24 @@
 **************************/
 
 html {
-  color-scheme: light-dark;
-  html:has([value="light"]:checked) {
-    color-scheme: light;
-  }
+  color-scheme: light dark;
+  --background-color: light-dark(beige, rgb(6, 5, 5));
+  --bg-invalid: var(--bg-invalid);
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: var(--highlight-invalid);
+  /* mijn vaste kleuren die in beide thema's hetzelfde blijven. */
+  --light: #fdfdfd;
+  --dark: #1b1b1b;
+  --circle-size: 30px;
+  --transition: all 600ms ease-in-out;
+  /* met light-dark () geef ik twee kleuren op.
+ de eerste kleur hoort bij light mode,
+ de tweede kleur hoort bij dark mode. */
+}
 
-  html:has([value="dark"]:checked) {
-    color-scheme: dark;
-  }
+html:has(#switch:checked) {
+  color-scheme: dark;
 }
 
 /**************************
@@ -37,8 +47,10 @@ html {
 }
 
 body {
-  font-family: "Comic Relief", system-ui;
-  background-color: beige;
+  font-family: "Marhey", system-ui;
+  background: var(--background-color);
+  color: light-dark(black, white);
+  font-size: 1rem;
 }
 
 img {
@@ -64,19 +76,24 @@ footer {
 **************************/
 
 main {
-  max-width: 1000px;
+  /* max-width: 1000px; */
   margin: 0 auto;
 }
 main section {
-  gap: 1rem;
-  padding: 1.5rem;
+  display: grid;
+  gap: 3rem;
+  padding-block: 1.5rem;
+  padding-inline: max(1.5rem, (100% - 1000px) / 2);
 }
 
 .muur {
-  background-color: darksalmon;
+  background-color: light-dark(darksalmon, #5a3a33);
   background-image: url("../images/Brickbackground.svg");
   background-size: cover;
   background-position: center;
+  min-height: 600px;
+  align-content: center;
+  gap: 3rem 10rem;
 
   grid-template-columns: repeat(6, 1fr);
   align-items: end;
@@ -87,6 +104,7 @@ main section {
 }
 .muur button:nth-child(4) {
   grid-column: span 4;
+  margin-top: 2rem;
 }
 
 .muur button:nth-child(5) {
@@ -94,20 +112,22 @@ main section {
 }
 
 .balkons {
-  background-color: beige;
+  background-color: light-dark(beige, #2b2520);
   grid-template-columns: repeat(4, 1fr);
   align-items: end;
+  gap: 2rem;
 }
 
 .straat {
-  background-color: cadetblue;
-  grid-template-columns: 1fr 2fr;
+  background-color: light-dark(cadetblue, #243c3d);
+  grid-template-columns: repeat(2, 1fr);
   align-items: end;
+  gap: 4rem;
 }
 
 h1 {
   color: black;
-  font-size: 5em;
+  font-size: 1em;
 }
 
 button {
@@ -132,8 +152,8 @@ header {
 
 .interesses {
   display: flex;
-
   list-style: none;
+  gap: 1.5rem;
 }
 .icoon-knop {
   background-color: bisque;
@@ -160,11 +180,236 @@ header {
 **************************/
 
 .webring h2 {
-  color: lime;
+  display: grid;
+  grid-template-columns: auto;
+  color: black;
   position: absolute;
   left: -9999em;
 }
 
 .webring a {
-  font-size: 2em;
+  font-size: 1em;
+}
+
+.form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: deeppink;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: lightpink;
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-valid);
+  outline-offset: 0.2em;
+  outline: hover state;
+}
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+footer {
+  padding: 0 1rem clamp(2rem, 6vw, 5rem);
+}
+
+footer form {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--paper);
+  border: 6px solid var(--wood);
+  border-radius: 1.75rem;
+  box-shadow: var(--shadow);
+}
+
+fieldset {
+  min-width: 0;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border: 2px dashed var(--wood-light);
+  border-radius: 0.75rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--tomato);
+}
+
+footer label {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  background-color: white;
+}
+
+footer label:last-child {
+  margin-bottom: 0;
+}
+
+footer input:not([type="checkbox"]),
+footer textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 2px solid var(--wood-light);
+  border-radius: 0.5rem;
+  background: var(--wall);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+  transition:
+    border-color 0.2s,
+    outline-color 0.2s;
+}
+
+footer textarea {
+  min-height: 10rem;
+  resize: vertical;
+  field-sizing: content;
+}
+
+footer input:focus-visible,
+footer textarea:focus-visible {
+  outline: 3px solid var(--mustard);
+  outline-offset: 2px;
+  border-color: var(--wood-dark);
+}
+
+footer input:user-invalid,
+footer textarea:user-invalid {
+  border-color: var(--tomato);
+}
+
+/* Checkboxes */
+footer label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-weight: 400;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+footer input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.2rem;
+  accent-color: var(--tomato);
+}
+
+/* Knop */
+footer button {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  border: 3px solid var(--wood-dark);
+  border-radius: 0.9rem;
+  background: var(--mustard);
+  color: var(--on-mustard);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 0.3rem 0 var(--wood-dark);
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+footer button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 0 var(--wood-dark);
+}
+
+footer button:active {
+  transform: translateY(0.3rem);
+  box-shadow: 0 0 0 5 var(--wood-dark);
+}
+
+footer button:focus-visible {
+  outline: 3px solid var(--tomato);
+  outline-offset: 3px;
+}
+
+/* dit is de code voor de toggle switch van de dark en light mode*/
+
+#switch {
+  position: absolute;
+  opacity: 0;
+}
+
+label[for="switch"] {
+  display: block;
+  width: 100px;
+  height: 40px;
+  position: relative;
+  cursor: pointer;
+}
+
+label[for="switch"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 40px;
+  background: var(--dark);
+  transition: var(--transition);
+}
+
+label[for="switch"]::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: var(--circle-size);
+  height: var(--circle-size);
+  border-radius: 50%;
+  background: var(--light);
+  transform-origin: 45px 15px;
+  z-index: 5;
+  transition: var(--transition);
+}
+
+#switch:checked + label::before {
+  background: var(--light);
+  transform: rotate(180deg);
+}
+
+#switch:checked + label::after {
+  background: var(--dark);
+  transform: rotate(-180deg);
+}
+
+html:has(#switch:checked) {
+  color-scheme: dark;
 }

@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="jouw naam" />
-    <meta name="color-scheme" content="dark light" />
+    <meta name="color-scheme" content="light dark" />
+    <input type="checkbox" id="switch" aria-label="donkere modus">
+    <label for="switch"></label>
+
+  
 
     <title>Shajis world</title>
     <link rel="stylesheet" href="./css/normal.css" />
@@ -18,15 +22,12 @@
   </head>
   <body>
     <header>
-      <h1>Shajis world</h1>
+      <h1>Digitale gebouw van Shaji</h1>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="https://github.com/shajiahbadshah-ai/Shaji-s-World.git">Learning Log</a></li>
-        </ul>
-      </nav>
-    </header>
-
+       
     <main>
       <section class="muur">
         <button>
@@ -60,6 +61,7 @@
         <button>
           <img src="images/balkon2.png" />
         </button>
+      </section>
 
         <section class="straat">
           <button>
@@ -72,24 +74,39 @@
 
     </main>
 
-    <form>
-    <label for="system-mode">
-      <input type="radio" id="system-mode" name="color-theme" value="auto" checked> 💻 auto
-    </label>
-    <label for="light-mode">
-      <input type="radio" id="light-mode" name="color-theme" value="light"> 🥛 Licht
-    </label>
-    <label for="dark-mode">
-      <input type="radio" id="dark-mode" name="color-theme" value="dark"> 🎱 Donker
-    </label>
-  </form>
+   
 
-    <footer><form action="https://api.web3forms.com/submit" method="POST">
+    <footer>
+      <form id="https://api.web3forms.com/submit" method="POST">
   <input type="hidden" name="access_key" value="ca3d3aea-7ef2-4b12-8988-bc22a942d597">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit Form</button>
-</form></footer>
-  </body>
-</html>
+
+  <fieldset>
+    <legend>jouw berichtje</legend>
+    <label>
+      naam
+      <input type="text" autocomplete="name" required>
+    </label>
+    <label>
+      <E-mail>
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>
+        berichtje
+        <textarea name="message" required></textarea>
+      </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>even checken</legend>
+        <label>
+          <input type="checkbox" name="akkoord" required>
+        </label>
+      </fieldset>
+
+      <button type="submit">versturen</button>
+      </form>
+      </footer>
+      </body>
+      </html>
+
+  
